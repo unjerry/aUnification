@@ -154,3 +154,6 @@
 [submodule "uni_projects/2026downAutumn/godotplayground"]
 	path = uni_projects/2026downAutumn/godotplayground
 	url = https://github.com/unjerry/godotplayground.git
+[submodule "uni_projects/2026downAutumn/blenderplayground"]
+	path = uni_projects/2026downAutumn/blenderplayground
+	url = https://github.com/unjerry/blenderplayground.git
