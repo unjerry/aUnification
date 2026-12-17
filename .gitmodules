@@ -157,3 +157,6 @@
 [submodule "uni_projects/2026downAutumn/blenderplayground"]
 	path = uni_projects/2026downAutumn/blenderplayground
 	url = https://github.com/unjerry/blenderplayground.git
+[submodule "uni_projects/2026downAutumn/CBECardKnuB"]
+	path = uni_projects/2026downAutumn/CBECardKnuB
+	url = https://github.com/unjerry/CBECardKnuB.git
