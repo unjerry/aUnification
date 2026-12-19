@@ -160,3 +160,6 @@
 [submodule "uni_projects/2026downAutumn/CBECardKnuB"]
 	path = uni_projects/2026downAutumn/CBECardKnuB
 	url = https://github.com/unjerry/CBECardKnuB.git
+[submodule "uni_projects/2026downAutumn/librechatplayground"]
+	path = uni_projects/2026downAutumn/librechatplayground
+	url = https://github.com/unjerry/librechatplayground.git
